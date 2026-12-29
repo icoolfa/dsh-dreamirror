@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Dreamirror DSH plugins",
+    "zh": "Dreamirror DSH 插件"
+  },
+  "description": {
+    "en": "Dreamirror media generation plugin for DeepSeek Harness.",
+    "zh": "Dreamirror 为 DeepSeek Harness 提供的媒体生成插件。"
+  },
+  "metadata": {
+    "categories": {
+      "media": {
+        "title": {
+          "en": "AI media",
+          "zh": "AI 媒体"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-dreamirror",
+      "title": {
+        "en": "Dreamirror",
+        "zh": "Dreamirror"
+      },
+      "description": {
+        "en": "Generate AI images and videos in DeepSeek Harness, and check task status and balance.",
+        "zh": "在 DeepSeek Harness 中生成 AI 图片和视频，并查询任务状态与账户余额。"
+      },
+      "icon": "./icon.png",
+      "author": "Dreamirror",
+      "homepage": "https://dreamirror.tv/",
+      "metadata": {
+        "category": "media",
+        "keywords": [
+          "dsh-plugin",
+          "dreamirror",
+          "image-generation",
+          "video-generation",
+          "mcp"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798560283,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/icoolfa/dsh-dreamirror.git",
+            "commit": "5f4b72f0a81ad26e56702dc2585cbbabd3634c9a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
