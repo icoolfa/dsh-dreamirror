@@ -1,0 +1,48 @@
+{
+  "name": "dsh-dreamirror",
+  "version": "1.0.0",
+  "description": "Dreamirror connector for DeepSeek Harness: generate AI images and videos, and check task status and balance.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://dreamirror.tv/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/icoolfa/dsh-dreamirror.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dreamirror",
+    "image-generation",
+    "video-generation",
+    "mcp"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.png",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
