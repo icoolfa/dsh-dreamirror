@@ -90,7 +90,15 @@ LICENSE
 
 ## Market listing
 
-The community DSH market uses a configured index source. A self-contained index for this package is in `market/index.json`; it uses this public repository as the install source. The index can be served from an HTTPS URL and added under **Plugins → Discover → Add index source**.
+The community DSH market uses a configured index source. A self-contained index for this package is in `market/index.json`; it uses this public repository as the install source.
+
+Index URL:
+
+```text
+https://raw.githubusercontent.com/icoolfa/dsh-dreamirror/main/market/index.json
+```
+
+Add it under **Plugins → Discover → Add index source**.
 
 To submit a listing:
 
